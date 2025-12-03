@@ -1,0 +1,82 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:dc8ed421-7362-48f7-aec7-1dc46059aa1d",
+  "version": 1,
+  "metadata": {
+
+    "timestamp": "2025-11-26T10:56:25Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "11.11.0",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@11.11.0",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@11.11.0",
+          "publisher": "OWASP Foundation",
+          "authors": [ { "name": "OWASP Foundation" } ]
+        }
+      ]
+    },
+    "authors": [ { "name": "OWASP Foundation" } ],
+    "lifecycles": [ { "phase": "build" } ],
+    "component": {
+      "type": "application",
+      "properties": [
+        {
+          "name": "cdx:dotnet:target_framework",
+          "value": "net5.0-windows"
+        }
+      ],
+      "name": "Lang_Form",
+      "purl": "pkg:nuget/Lang_Form@latest?output_type=WinExe",
+      "bom-ref": "pkg:nuget/Lang_Form@latest?output_type=WinExe"
+    },
+    "properties": [
+      {
+        "name": "cdx:bom:componentTypes",
+        "value": "nuget"
+      }
+    ]
+  },
+  "components": [
+
+    {
+      "group": "",
+      "name": "Lang_Form",
+      "version": "1.0.0",
+      "purl": "pkg:nuget/Lang_Form@1.0.0",
+      "type": "application",
+      "bom-ref": "pkg:nuget/Lang_Form@1.0.0"
+    }
+  ],
+  "services": [],
+  "dependencies": [
+    {
+      "ref": "pkg:nuget/Lang_Form@latest?output_type=WinExe",
+      "dependsOn": []
+    }
+  ],
+  "annotations": [
+    {
+      "bom-ref": "metadata-annotations",
+      "subjects": 
+      [ "pkg:nuget/Lang_Form@latest?output_type=WinExe" ],
+      "annotator": {
+        "component": {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "11.11.0",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@11.11.0",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@11.11.0",
+          "publisher": "OWASP Foundation",
+          "authors": [ { "name": "OWASP Foundation" } ]
+        }
+      },
+      "timestamp": "2025-11-26T10:56:25Z",
+      "text": "This Software Bill-of-Materials (SBOM) document was created on Wednesday, November 26, 2025 with cdxgen. The data was captured during the build lifecycle phase. The document describes an application named 'Lang_Form'. There are 1 components."
+    }
+  ]}

@@ -1,0 +1,48 @@
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.exe
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.deps.json
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.runtimeconfig.json
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.runtimeconfig.dev.json
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.dll
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\ref\Lang_Form.dll
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.pdb
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.csproj.AssemblyReference.cache
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.Form1.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.csproj.GenerateResource.cache
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.AssemblyInfoInputs.cache
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.AssemblyInfo.cs
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.csproj.CoreCompileInputs.cache
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.dll
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\ref\Lang_Form.dll
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.pdb
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.genruntimeconfig.cache
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.Game_Form.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.Properties.Resources.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.Form3.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.AchievementForm.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.LoginForm.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4 (Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.DataChangeRecord.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.exe
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.deps.json
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.runtimeconfig.json
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.runtimeconfig.dev.json
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.dll
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\ref\Lang_Form.dll
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\bin\Debug\net5.0-windows\Lang_Form.pdb
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.csproj.AssemblyReference.cache
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.AchievementForm.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.Form1.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.Game_Form.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.Form3.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.DataChangeRecord.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.LoginForm.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.Properties.Resources.resources
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.csproj.GenerateResource.cache
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.AssemblyInfoInputs.cache
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.AssemblyInfo.cs
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.csproj.CoreCompileInputs.cache
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.dll
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\ref\Lang_Form.dll
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.pdb
+C:\Mager\ИНФОРМАТИКА\Игры\Игра4_(Языки)\Lang_Form\Lang_Form\obj\Debug\net5.0-windows\Lang_Form.genruntimeconfig.cache
